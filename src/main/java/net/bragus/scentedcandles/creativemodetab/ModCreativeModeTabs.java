@@ -27,7 +27,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.CANDELILLA_WAX);
                         output.accept(ModBlocks.CANDELILLA_WAX_BLOCK);
                         output.accept(ModItems.GOLDEN_STRING);
-
+                        output.accept(ModItems.OZOKERITE);
 
 
 

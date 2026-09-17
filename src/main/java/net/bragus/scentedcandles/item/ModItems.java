@@ -14,6 +14,7 @@ public class ModItems {
     public static final DeferredItem<Item> CANDELILLA = ITEMS.registerSimpleItem("candelilla");
     public static final DeferredItem<Item> CANDELILLA_WAX = ITEMS.registerSimpleItem("candelilla_wax");
     public static final DeferredItem<Item> GOLDEN_STRING = ITEMS.registerSimpleItem("golden_string");
+    public static final DeferredItem<Item> OZOKERITE = ITEMS.registerSimpleItem("ozokerite");
 
     // Block item for candelilla wax block
     public static final DeferredItem<Item> CANDELILLA_WAX_BLOCK_ITEM = ITEMS.registerItem("candelilla_wax_block",

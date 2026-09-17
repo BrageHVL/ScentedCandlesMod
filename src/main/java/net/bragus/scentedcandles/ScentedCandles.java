@@ -59,6 +59,7 @@ public class ScentedCandles {
             event.accept(ModItems.CANDELILLA);
             event.accept(ModItems.CANDELILLA_WAX);
             event.accept(ModItems.GOLDEN_STRING);
+            event.accept(ModItems.OZOKERITE);
         }
 
         if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {

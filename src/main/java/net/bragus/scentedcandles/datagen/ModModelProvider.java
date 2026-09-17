@@ -19,6 +19,7 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(ModItems.CANDELILLA.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.CANDELILLA_WAX.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.GOLDEN_STRING.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.OZOKERITE.get(), ModelTemplates.FLAT_ITEM);
 
 
         /* BLOCKS */
