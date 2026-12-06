@@ -19,6 +19,10 @@ public class ModBlocks {
             properties -> new Block(properties.strength(0.6f)
                     .requiresCorrectToolForDrops().sound(SoundType.CORAL_BLOCK)));
 
+    public static final DeferredBlock<Block> OZOKERITE_ORE = registerBlock("ozokerite_ore",
+            properties -> new Block(properties.strength(3.0f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
 
 
 

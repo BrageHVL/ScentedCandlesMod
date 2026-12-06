@@ -20,9 +20,11 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(ModItems.CANDELILLA_WAX.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.GOLDEN_STRING.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.OZOKERITE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.OZOKERITE_WAX.get(), ModelTemplates.FLAT_ITEM);
 
 
         /* BLOCKS */
         blockModels.createTrivialCube(ModBlocks.CANDELILLA_WAX_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.OZOKERITE_ORE.get());
     }
 }

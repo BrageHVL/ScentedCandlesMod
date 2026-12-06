@@ -3,8 +3,10 @@
   "item.scentedcandles.candelilla_wax": "Candelilla Wax",
   "item.scentedcandles.golden_string": "Golden String",
   "item.scentedcandles.ozokerite": "Raw Ozokerite",
+  "item.scentedcandles.ozokerite_wax": "Ozokerite Wax",
 
   "block.scentedcandles.candelilla_wax_block": "Candelilla Wax Block",
+  "block.scentedcandles.ozokerite_ore": "Ozokerite Ore",
 
   "creativemodetab.scentedcandles.scented_candles": "Scented Candles"
 }

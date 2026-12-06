@@ -22,13 +22,15 @@ public class ModCreativeModeTabs {
             () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.CANDELILLA.get()))
                     .title(Component.translatable("creativemodetab.scentedcandles.scented_candles"))
                     .displayItems((itemDisplayParameters, output) -> {
-                        // Add items/blocks here
+                        // Add items
                         output.accept(ModItems.CANDELILLA);
                         output.accept(ModItems.CANDELILLA_WAX);
-                        output.accept(ModBlocks.CANDELILLA_WAX_BLOCK);
                         output.accept(ModItems.GOLDEN_STRING);
                         output.accept(ModItems.OZOKERITE);
+                        output.accept(ModItems.OZOKERITE_WAX);
 
+                        output.accept(ModBlocks.CANDELILLA_WAX_BLOCK);
+                        output.accept(ModBlocks.OZOKERITE_ORE);
 
 
                     }).build());
