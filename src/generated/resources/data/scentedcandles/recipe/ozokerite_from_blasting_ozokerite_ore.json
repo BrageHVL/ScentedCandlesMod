@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "experience": 0.25,
+  "group": "ozokerite",
+  "ingredient": "scentedcandles:ozokerite_ore",
+  "result": {
+    "id": "scentedcandles:ozokerite"
+  }
+}

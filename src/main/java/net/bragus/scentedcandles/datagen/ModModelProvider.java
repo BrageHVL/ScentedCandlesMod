@@ -26,5 +26,8 @@ public class ModModelProvider extends ModelProvider {
         /* BLOCKS */
         blockModels.createTrivialCube(ModBlocks.CANDELILLA_WAX_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.OZOKERITE_ORE.get());
+        blockModels.createTrivialCube(ModBlocks.OZOKERITE_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.OZOKERITE_WAX_BLOCK.get());
+
     }
 }

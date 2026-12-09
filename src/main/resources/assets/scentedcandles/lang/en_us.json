@@ -7,6 +7,8 @@
 
   "block.scentedcandles.candelilla_wax_block": "Candelilla Wax Block",
   "block.scentedcandles.ozokerite_ore": "Ozokerite Ore",
+  "block.scentedcandles.ozokerite_block": "Ozokerite Block",
+  "block.scentedcandles.ozokerite_wax_block": "Ozokerite Wax Block",
 
   "creativemodetab.scentedcandles.scented_candles": "Scented Candles"
 }

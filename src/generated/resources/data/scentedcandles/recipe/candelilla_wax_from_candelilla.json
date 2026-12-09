@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "candelilla_wax",
+  "ingredients": [
+    "scentedcandles:candelilla"
+  ],
+  "result": {
+    "id": "scentedcandles:candelilla_wax"
+  }
+}

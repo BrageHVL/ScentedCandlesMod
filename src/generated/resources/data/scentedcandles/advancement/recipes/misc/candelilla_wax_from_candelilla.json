@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_candelilla": {
+      "conditions": {
+        "items": [
+          {
+            "items": "scentedcandles:candelilla"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "scentedcandles:candelilla_wax_from_candelilla"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_candelilla"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "scentedcandles:candelilla_wax_from_candelilla"
+    ]
+  }
+}

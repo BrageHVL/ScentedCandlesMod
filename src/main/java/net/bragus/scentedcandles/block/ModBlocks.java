@@ -1,7 +1,9 @@
 package net.bragus.scentedcandles.block;
 
 import net.bragus.scentedcandles.ScentedCandles;
+import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;
@@ -17,12 +19,19 @@ public class ModBlocks {
     // Add blocks here
     public static final DeferredBlock<Block> CANDELILLA_WAX_BLOCK = registerBlock("candelilla_wax_block",
             properties -> new Block(properties.strength(0.6f)
-                    .requiresCorrectToolForDrops().sound(SoundType.CORAL_BLOCK)));
+                    .sound(SoundType.CORAL_BLOCK)));
 
     public static final DeferredBlock<Block> OZOKERITE_ORE = registerBlock("ozokerite_ore",
+            properties -> new DropExperienceBlock(UniformInt.of(0, 2), properties.strength(3.0f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+    public static final DeferredBlock<Block> OZOKERITE_BLOCK = registerBlock("ozokerite_block",
             properties -> new Block(properties.strength(3.0f)
                     .requiresCorrectToolForDrops().sound(SoundType.STONE)));
 
+    public static final DeferredBlock<Block> OZOKERITE_WAX_BLOCK = registerBlock("ozokerite_wax_block",
+            properties -> new Block(properties.strength(0.6f)
+                    .sound(SoundType.CORAL_BLOCK)));
 
 
 

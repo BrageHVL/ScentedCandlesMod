@@ -24,6 +24,12 @@ public class ModItems {
     public static final DeferredItem<Item> OZOKERITE_ORE_ITEM = ITEMS.registerItem("ozokerite_ore",
             properties -> new BlockItem(ModBlocks.OZOKERITE_ORE.get(), properties.useBlockDescriptionPrefix()));
 
+    public static final DeferredItem<Item> OZOKERITE_BLOCK_ITEM = ITEMS.registerItem("ozokerite_block",
+            properties -> new BlockItem(ModBlocks.OZOKERITE_BLOCK.get(), properties.useBlockDescriptionPrefix()));
+
+    public static final DeferredItem<Item> OZOKERITE_WAX_BLOCK_ITEM = ITEMS.registerItem("ozokerite_wax_block",
+            properties -> new BlockItem(ModBlocks.OZOKERITE_WAX_BLOCK.get(), properties.useBlockDescriptionPrefix()));
+
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "scentedcandles:block/ozokerite_wax_block"
+  }
+}

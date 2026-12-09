@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "ozokerite",
+  "ingredients": [
+    "scentedcandles:ozokerite_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "scentedcandles:ozokerite"
+  }
+}

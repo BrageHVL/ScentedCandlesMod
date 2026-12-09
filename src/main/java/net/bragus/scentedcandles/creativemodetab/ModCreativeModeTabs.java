@@ -31,6 +31,9 @@ public class ModCreativeModeTabs {
 
                         output.accept(ModBlocks.CANDELILLA_WAX_BLOCK);
                         output.accept(ModBlocks.OZOKERITE_ORE);
+                        output.accept(ModBlocks.OZOKERITE_BLOCK);
+                        output.accept(ModBlocks.OZOKERITE_WAX_BLOCK);
+
 
 
                     }).build());

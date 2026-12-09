@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ozokerite_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": "scentedcandles:ozokerite_ore"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "scentedcandles:ozokerite_from_blasting_ozokerite_ore"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ozokerite_ore"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "scentedcandles:ozokerite_from_blasting_ozokerite_ore"
+    ]
+  }
+}

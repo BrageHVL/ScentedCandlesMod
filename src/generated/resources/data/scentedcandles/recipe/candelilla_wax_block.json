@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "candelilla_wax",
+  "key": {
+    "C": "scentedcandles:candelilla_wax"
+  },
+  "pattern": [
+    "CCC",
+    "CCC",
+    "CCC"
+  ],
+  "result": {
+    "id": "scentedcandles:candelilla_wax_block"
+  }
+}

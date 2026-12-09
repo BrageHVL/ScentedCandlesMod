@@ -1,0 +1,22 @@
+{
+  "values": {
+    "scentedcandles:candelilla_wax": {
+      "burn_time": 400
+    },
+    "scentedcandles:candelilla_wax_block": {
+      "burn_time": 4000
+    },
+    "scentedcandles:ozokerite": {
+      "burn_time": 800
+    },
+    "scentedcandles:ozokerite_block": {
+      "burn_time": 8000
+    },
+    "scentedcandles:ozokerite_wax": {
+      "burn_time": 1600
+    },
+    "scentedcandles:ozokerite_wax_block": {
+      "burn_time": 16000
+    }
+  }
+}

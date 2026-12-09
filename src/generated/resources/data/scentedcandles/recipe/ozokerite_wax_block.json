@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "ozokerite",
+  "key": {
+    "O": "scentedcandles:ozokerite_wax"
+  },
+  "pattern": [
+    "OOO",
+    "OOO",
+    "OOO"
+  ],
+  "result": {
+    "id": "scentedcandles:ozokerite_wax_block"
+  }
+}
